@@ -38,34 +38,34 @@ ___
 ___
 ### Lyricgen Routes:
 **/generate**<br>METHOD = POST<br>
-Input: Name of model to use for text generation, keywords to use in text generation
-Output: Generated Text
+INPUT: Name of model to use for text generation, keywords to use in text generation<br>
+OUTPUT: Generated Text
 ___
 
 ### Voice synthesis functions<br>
 
-**expandContractions()**
+**expandContractions()**<br>
 The voice synthesis model struggles and fails on some contractions. This function expands all english contractions found.
 
-Input: text
-Output: text with english contractons expanded
+INPUT: text<br>
+OUTPUT: text with english contractons expanded
 
-**changeLineWordLength(text,minimum)**
+**changeLineWordLength(text,minimum)**<br>
 Loops forward from the first line and appends lines together so that lines from the start are greater than the minimum if possible.
 
 Currently does not look backwards at all so if the last line is less than the minimum it will NOT get appended to the previous line.
 
-Input: block of text, lines are separated by \n
-Output: block of text, each line to have a word length of at least the minimum, lines separated by \n
+INPUT: block of text, lines are separated by \n<br>
+OUTPUT: block of text, each line to have a word length of at least the minimum, lines separated by \n
 
-**extractKeywords(sentence)**
+**extractKeywords(sentence)**<br>
 A Rake technique is used to remove all stop words from a sentence and extract the keywords.
 
-INPUT: string respresenting a sentence
+INPUT: string respresenting a sentence<br>
 OUTPUT: string of keywords
 ___
 ### Voice Synthesis Routes
-___
+
 **/synthesis**<br>
 METHOD = POST<br>
 
@@ -76,21 +76,21 @@ INPUT: text block with lines separated by '\n'<br>
 OUTPUT: synthesises voice for each line and saves them to a file.
 <br>* *On success client then plays files to user.*
 <br>* *On failure the client is sent the line that failed and the entire text block.*
-___
+
 **/kwGoogleAus**<br>
 METHOD = GET<br>
 
 Pytrends is used to access popular keywords on Google from Australia.<br>
 INPUT: None. Called by keyword generation in the client. <br>
 OUTPUT: keywords
-___
+
 **/kwGoogleUSA**<br>
 METHOD = GET<br>
 
 Pytrends is used to access popular keywords on Google from USA.<br>
 INPUT: None. Called by keyword generation in the client. <br>
 OUTPUT: keywords
-___
+
 **/kwRedditNewsHot**<br>
 METHOD = GET<br>
 
@@ -101,7 +101,7 @@ Topic headings are passed through *extractKeywords()* before being returned to t
 
 INPUT: None. Called by keyword generation in the client. <br>
 OUTPUT: keywords extracted from Reddit Subreddit topic
-___
+
 
 **/kwRedditNewsNew**<br>
 METHOD = GET<br>
@@ -113,7 +113,7 @@ Topic headings are passed through *extractKeywords()* before being returned to t
 
 INPUT: None. Called by keyword generation in the client. <br>
 OUTPUT: keywords extracted from Reddit Subreddit topic
-___
+
 **/kwRedditFunnyNew**<br>
 METHOD = GET<br>
 
@@ -124,7 +124,7 @@ SUBREDDIT = Funny
 
 INPUT: None. Called by keyword generation in the client. <br>
 OUTPUT: keywords extracted from Reddit Subreddit topic
-___
+
 **/kwRedditFunnyNew**<br>
 METHOD = GET<br>
 
