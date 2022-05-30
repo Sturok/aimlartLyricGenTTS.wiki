@@ -16,6 +16,7 @@ ___
 3. The colored boxes contain the controls.<br><br>
 The left box contains
    -  keywords selection (from an automated source, or choose your own)
+   -  a text entry field which is enabled if you select to enter your own keywords
    - Go button which starts the text generatoin and voice synthesis process after keywords are chosen.<br><br>The right box contains automation controls
    - "Start Automation" - this locks the left controls and starts a continuous cycle of text generation and voice synthesis
    - "Stop Automation" - this stops automation and refreshes the browser to stop the playing audio
