@@ -2,7 +2,7 @@
 
 
 # Client
-![Image of the Voice of Laurie Anderson](UI picture here)
+![Image of the Voice of Laurie Anderson](https://github.com/Sturok/aimlartLyricGenTTS/blob/main/images/LyricgenTTS.png)
 
 The main TTS server is setup to serve ./templates/tts.html when the site is visited.<br>
 tts.html - This file contains the helper functons and routes for the client to function.
