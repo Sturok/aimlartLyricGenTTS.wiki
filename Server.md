@@ -22,7 +22,7 @@ The servers (TTS server and Cleanup server) are manages by **Supervisord** which
 
 **storage.py** - contains the code to store files to the aiml google bucket used in main.py
 
-**synthesize.py** - contain voice synthesis code from - 
+**synthesize.py** - contain voice synthesis code from - https://github.com/BenAAndrew/Voice-Cloning-App
 
 # Server Functions and Routes
 ___
