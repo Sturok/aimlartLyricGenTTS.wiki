@@ -79,7 +79,7 @@ The disabled status of the Go button is set to true.
 INPUT: a DOM div<br>
 OUTPUT: the CSS classes of the div are changed to stop user from being able to click inside the div
 
-<**reenableDiv(div)**<br>
+**reenableDiv(div)**<br>
 INPUT: a DOM div<br>
 OUTPUT: the CSS classes of the div are changed to enable user to click inside the div
 
