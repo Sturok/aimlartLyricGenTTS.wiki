@@ -57,7 +57,7 @@ This requests keyword generation from Reddit - Subreddit: Funny - New<br>
 If automated then onLoad() is called.
 
 **clickEnterYourOwn()**<br>
-The input field is enabled for user to enter keywords<br><br><br>
+The input field is enabled for user to enter keywords<br>
 If automated then onLoad() is called.
 
 **onclickStart()**<br>
