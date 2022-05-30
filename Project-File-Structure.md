@@ -22,7 +22,7 @@
 |   |   laflip-min.jpg
 |   |   myQueue.js  [Queue data structure
 |   |   tts.css [CSS file for tts.html]
-|   |   tts.js [JScrip file for tts.html]
+|   |   tts.js [JavaScript file for tts.html]
 |   |   worker.js [Script for worker Javascript Worker]
 |   └─── output [directory where temp output files are created]
 └─── synthesis [files for voice synthesis]
