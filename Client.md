@@ -2,7 +2,7 @@
 
 The main TTS server is setup to serve ./templates/tts.html when the site is visited.<br>
 /static/tts.js - The UI functions, helper functions and XHR requests.<br>
-/static/worker.js - A copy of the keyword generation and text generation requests/functions
+/static/worker.js - A copy of the keyword generation and text generation requests/functions<br>
 /static/myQueue.js - A queue data structure
 ___
 ## User Interface
