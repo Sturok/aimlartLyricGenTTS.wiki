@@ -1,7 +1,9 @@
 ![Image of the Voice of Laurie Anderson](https://github.com/Sturok/aimlartLyricGenTTS/blob/main/images/LyricgenTTS.png)
 
 The main TTS server is setup to serve ./templates/tts.html when the site is visited.<br>
-tts.html - This file contains the helper functons and routes for the client to function.
+/static/tts.js - The UI functions, helper functions and XHR requests.<br>
+/static/worker.js - A copy of the keyword generation and text generation requests/functions
+/static/myQueue.js - A queue data structure
 ___
 ## User Interface
 
@@ -11,7 +13,7 @@ The user interface is separated into 3 main regions:
 2. The "Keywords used" area updates and shows the user the keywords used to generate text.<br>
    A 'v' button can be used to toggle the visibility of this section
 ___
-3. The coloured boxes contain the controls.<br><br>
+3. The colored boxes contain the controls.<br><br>
 The left box contains
    -  keywords selection (from an automated source, or choose your own)
    - Go button which starts the text generatoin and voice synthesis process after keywords are chosen.<br><br>The right box contains automation controls
